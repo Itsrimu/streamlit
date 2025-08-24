@@ -15,7 +15,7 @@ pip install uv
 ```
 
 ## Run Streanlit App 
-uv init
+
 ```
 uvx run streamlit file_name
 ```
