@@ -9,8 +9,10 @@ pip install uv
 
 ```
 ## Add Streamlit Project
+```
 1. uv init
-2. uv add streamlit project_name
+2. uv add streamlit
+```
 
 ## Run Streanlit App 
 uv init
